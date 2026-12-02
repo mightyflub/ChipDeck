@@ -763,3 +763,9 @@ blob), so it was recommended; the owner picked it.
 - The in-app header logo is now `assets/icon/chipdeck-512.png` and the
   notification icon (`drawable/ic_stat_chipdeck.xml`) is the same triangle
   as a vector.
+
+## 2026-12-02: Release 0.11.1
+
+The owner asked for a release after the icon PR merged. Notes in
+`docs/releases/0.11.1.md`; released with the usual manual "build" run on
+main with "release" ticked. Next work should bump pubspec past 0.11.1.

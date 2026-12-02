@@ -83,7 +83,7 @@ keep it up to date when a platform is tried.
 
 ## Current state (2026-12-02)
 
-- **App icon (0.11.1):** the owner asked for a proper icon. Three concepts
+- **App icon (0.11.1, released 2026-12-02):** the owner asked for a proper icon. Three concepts
   were drawn (chip, cassette, pixel play button); the owner picked the
   **pixel play button** (2026-12-02): a chunky pixel-art play triangle made of rainbow
   raster bars on the app's dark navy, which also reads as a VU meter and
