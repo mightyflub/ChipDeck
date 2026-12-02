@@ -747,7 +747,7 @@ A, a DIP sound chip with four rainbow square waves; B, a cassette with a
 rainbow label and a scope trace; C, a pixel-art play button made of rainbow
 raster bars. Previews at 256/128/96/48/32/16 px under Android round and
 squircle masks showed C reads best when small (A got busy, B became a white
-blob), so it was recommended and is the one wired in.
+blob), so it was recommended; the owner picked it.
 
 - Everything is generated from `tools/icon/concepts.py` (all three
   concepts stay there, so switching is one argument) by

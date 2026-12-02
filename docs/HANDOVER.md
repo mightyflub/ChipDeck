@@ -84,8 +84,8 @@ keep it up to date when a platform is tried.
 ## Current state (2026-12-02)
 
 - **App icon (0.11.1):** the owner asked for a proper icon. Three concepts
-  were drawn (chip, cassette, pixel play button); wired in is the recommended
-  **pixel play button** (awaiting the owner's confirmation): a chunky pixel-art play triangle made of rainbow
+  were drawn (chip, cassette, pixel play button); the owner picked the
+  **pixel play button** (2026-12-02): a chunky pixel-art play triangle made of rainbow
   raster bars on the app's dark navy, which also reads as a VU meter and
   stays legible at 16 px. Source is code: `tools/icon/concepts.py` writes
   the SVGs, `tools/icon/render.js` rasterises them into the Windows .ico
