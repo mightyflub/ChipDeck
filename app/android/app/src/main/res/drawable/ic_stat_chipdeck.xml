@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Notification icon: four stripes, like the app logo. -->
+<!-- Notification icon: the app icon's pixel play button. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="24dp" android:height="24dp"
     android:viewportWidth="24" android:viewportHeight="24">
     <path android:fillColor="#FFFFFFFF"
-        android:pathData="M4,5h16v2.4H4z M4,9.2h16v2.4H4z M4,13.4h16v2.4H4z M4,17.6h16V20H4z"/>
+        android:pathData="M5,3h3.2v1.6H5z M5,5h6.4v1.6H5z M5,7h9.6v1.6H5z M5,9h12.8v1.6H5z M5,11h16v1.6H5z M5,13h12.8v1.6H5z M5,15h9.6v1.6H5z M5,17h6.4v1.6H5z M5,19h3.2v1.6H5z"/>
 </vector>

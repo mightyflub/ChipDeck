@@ -81,7 +81,21 @@ files `ChipDeck-<version>-windows-x64.zip`, `ChipDeck-<version>-android.apk`
 The README "Which platforms are tested" table says which builds are tested;
 keep it up to date when a platform is tried.
 
-## Current state (2026-11-05)
+## Current state (2026-12-02)
+
+- **App icon (0.11.1):** the owner asked for a proper icon. Three concepts
+  were drawn (chip, cassette, pixel play button); the owner picked the
+  **pixel play button** (2026-12-02): a chunky pixel-art play triangle made of rainbow
+  raster bars on the app's dark navy, which also reads as a VU meter and
+  stays legible at 16 px. Source is code: `tools/icon/concepts.py` writes
+  the SVGs, `tools/icon/render.js` rasterises them into the Windows .ico
+  (16-256 px, small sizes zoomed in), Android legacy + adaptive launcher
+  icons (background, foreground, and a monochrome layer for themed icons
+  on Android 13+), and `app/assets/icon/chipdeck-512.png`, which the app
+  header now shows instead of the old four-stripe logo. The Android
+  notification icon is the same triangle. See `tools/icon/README.md` to
+  change it. Landed on both platforms. Linux runner has no icon (not a
+  target).
 
 - **Favourites and your own playlists (0.11.0, branch claude/project-thread-v2ksvd):**
   The owner asked (2026-11-05) for favourites and user-made playlists, testing
@@ -305,6 +319,7 @@ tests/data/               chipdeck-test.sid/.sndh/.ym/.mod/.xm (our own public-d
 tools/make_test_sid.py    regenerates the SID test tune
 tools/make_test_atari.py  regenerates the SNDH (hand-assembled 68000) and YM test tunes
 tools/make_test_mod.py    regenerates the MOD test tune (make_test_xm.py: the XM)
+tools/icon/                app icon source (concepts.py SVGs, render.js -> .ico + Android mipmaps)
 tools/make_test_tfmx.py   regenerates mdat./smpl.chipdeck-test (make_test_tfmxst.py: the TFMX-ST pair)
 third_party/              vendored libsidplayfp, libresidfp, AtariAudio, libxmp, miniaudio + CMake build
 cmake/                    toolchain file for MinGW cross-compile
@@ -360,6 +375,7 @@ docs/                     HANDOVER.md (this), NOTES.md (log)
 | App audio | Native: miniaudio inside chipdeck.dll | No Flutter audio plugin needed; same code on Android |
 | App <-> core | dart:ffi to a C API, metadata probing in a background isolate | Simple, no platform channels |
 | App look | Dark theme, violet accent (#8E7CFF), cyan phosphor scope | Retro feel, readable |
+| App icon | Pixel-art rainbow play button, generated from code in tools/icon | Original, legible at 16 px, one source for Windows/Android/in-app (2026-12-02) |
 | SNDH + YM emulation | AtariAudio 1.27 (vendored, MIT) | One small dependency-free library for both formats; see SNDH_YM_PLAN.md |
 | MOD + XM playback | libxmp 4.6.3 (vendored, MIT) | Plain C, small, Amiga Paula mixer, subsong scan with durations; libopenmpt is bigger C++ (NOTES.md 2026-11-04) |
 | Telling formats apart | Magic bytes, then libxmp, then libsidplayfp; `cd_info.system` | MODs have no reliable magic; C64 extensions without magic skip libxmp |
