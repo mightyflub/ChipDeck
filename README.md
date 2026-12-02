@@ -1,3 +1,5 @@
+<img src="app/assets/icon/chipdeck-512.png" alt="ChipDeck icon" width="96" align="right">
+
 # ChipDeck
 
 Retro chiptune player for Windows and Android. Plays C64 `.sid` (via
@@ -65,7 +67,7 @@ Visual Studio as above, plus Flutter 3.47.9 and Windows Developer Mode
 ```
 cd app
 flutter pub get
-flutter build windows --release --dart-define=CHIPDECK_VERSION=0.11.0-local
+flutter build windows --release --dart-define=CHIPDECK_VERSION=0.11.1-local
 ```
 
 The app is in `app\build\windows\x64\runner\Release\` (`chipdeck.exe` plus
@@ -79,7 +81,7 @@ Studio's SDK Manager installs them).
 ```
 cd app
 flutter pub get
-flutter build apk --release --dart-define=CHIPDECK_VERSION=0.11.0-local
+flutter build apk --release --dart-define=CHIPDECK_VERSION=0.11.1-local
 ```
 
 The APK is `app/build/app/outputs/flutter-apk/app-release.apk`. Without
@@ -105,7 +107,7 @@ ctest --test-dir build
 sudo apt install ninja-build libgtk-3-dev clang cmake
 cd app
 flutter pub get
-flutter build linux --release --dart-define=CHIPDECK_VERSION=0.11.0-local
+flutter build linux --release --dart-define=CHIPDECK_VERSION=0.11.1-local
 build/linux/x64/release/bundle/chipdeck
 ```
 

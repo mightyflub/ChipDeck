@@ -738,3 +738,28 @@ for every platform on the front page, saying which are tested.
   status, and build steps for Windows (CLI, app), Android, Linux (CLI,
   app), MinGW cross-compile, macOS CLI (untested, no Mac), and a note that
   macOS/iOS apps would need new Flutter runners.
+
+## 2026-12-02: App icon (0.11.1)
+
+The owner asked for a nice app icon. Three original concepts were drawn in
+the app's palette (navy background, the rainbow from the old header logo):
+A, a DIP sound chip with four rainbow square waves; B, a cassette with a
+rainbow label and a scope trace; C, a pixel-art play button made of rainbow
+raster bars. Previews at 256/128/96/48/32/16 px under Android round and
+squircle masks showed C reads best when small (A got busy, B became a white
+blob), so it was recommended and is the one wired in.
+
+- Everything is generated from `tools/icon/concepts.py` (all three
+  concepts stay there, so switching is one argument) by
+  `tools/icon/render.js`, which uses Playwright's Chromium to rasterise and
+  Pillow to pack the .ico. No Flutter icon plugin is needed.
+- The art is drawn on a 1024 canvas standing for Android's 108dp adaptive
+  layer; launchers show the middle 72dp, so the legacy and Windows icons use
+  the middle two thirds, and Windows sizes up to 32 px zoom in further
+  (middle 58%) so the triangle keeps its pixels.
+- Adaptive icon: `mipmap-anydpi-v26/ic_launcher.xml` with background,
+  foreground and monochrome PNG layers per density; the monochrome layer is
+  the foreground in white, for Android 13 themed icons.
+- The in-app header logo is now `assets/icon/chipdeck-512.png` and the
+  notification icon (`drawable/ic_stat_chipdeck.xml`) is the same triangle
+  as a vector.
